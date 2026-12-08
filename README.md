@@ -84,9 +84,9 @@
 <p align="center"><sub>Slides 3 and 4: what each other option would cost, then the weighted screening matrix. Slide 3 is drawn on the same aerial as slide 2.</sub></p>
 
 <p align="center">
-  <img src="media/figures/five-way-recommendation.png" width="70%" alt="Slide: Recommendation, simplify and square: plaza, streetcar first, short crossings, rail tie-in">
+  <img src="media/figures/five-way-recommendation.png" width="62%" alt="Slide: Recommendation, simplify and square: plan on the aerial with the plaza, streetcar first, short crossings and rail tie-in">
 </p>
-<p align="center"><sub>Slide 5, the recommendation. The slide's own note: Bing Maps aerial with design overlay, AI renders show the idea, not the exact site. All from the <a href="slides/technical-check-in-4-indiana-ave-five-way-slides.pdf">Technical Check-In 4 slides</a>.</sub></p>
+<p align="center"><sub>Slide 5, the recommendation, on a Bing Maps aerial with the design overlay. The slide's two AI concept renders are left off here because they show people. All from the <a href="slides/technical-check-in-4-indiana-ave-five-way-slides.pdf">Technical Check-In 4 slides</a>.</sub></p>
 
 <a href="https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s5_map_dark.svg"><img alt="05 The corridor map: Reynolds Railway Corridor Explorer. Both corridors in 2D and 3D, the station hubs, the traffic results by segment and intersection, and a ride along each corridor. Live corridor map: claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G. Pixel art of the map's ride view along Corridor A." src="assets/s5_map_light.svg" width="100%"></picture></a>
 <p align="center">

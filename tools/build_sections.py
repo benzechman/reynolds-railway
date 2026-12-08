@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the animated section openers of the README (six SVGs, light and dark).
 
-usage, from the repo root:  python3 tools/build_sections.py
+usage, from the repo root:  python tools/build_sections.py   (python3 on macOS or Linux)
 
 Reads   media/route-options/*.jpg, media/map/map-downtown-candidate-streets-3d.jpg,
         media/map/map-ride-view-phone.png   (pixelated into the openers' artwork)
@@ -232,11 +232,10 @@ def content(t):
     s.add(s.y, f'<g class="l" @D@><rect x="{X0}" y="{s.y - 11:.1f}" width="12" height="12" fill="{t["gold"]}"/><text x="{X0 + 20}" y="{s.y:.1f}" class="mu">mine</text>'
                f'<rect x="{X0 + 90}" y="{s.y - 11:.1f}" width="12" height="12" fill="{t["lineb"]}"/><text x="{X0 + 110}" y="{s.y:.1f}" class="mu">team of four</text>'
                f'<text x="{W - X0}" y="{s.y:.1f}" class="sm" text-anchor="end">dates from the deliverables table below</text></g>')
-    path = f"M{X0 + 30} {ty} L{W - X0 - 30} {ty}"
-    s.car = (ty, f'<g class="car" opacity="0"><rect x="-21" y="-8" width="42" height="16" rx="3" fill="{t["ink"]}"/>'
-                 f'<rect x="-16" y="-4" width="8" height="6" fill="{t["gold"]}"/><rect x="-4" y="-4" width="8" height="6" fill="{t["gold"]}"/><rect x="8" y="-4" width="8" height="6" fill="{t["gold"]}"/>'
-                 f'<set attributeName="opacity" to="1" begin="@B@s" fill="freeze"/>'
-                 f'<animateMotion dur="14s" begin="@B@s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.45;0.5;0.95;1" calcMode="linear" path="{path}"/></g>')
+    # the streetcar runs the line once and parks past the last stop (CSS offset-path, no SMIL)
+    path = f"M{X0 + 30} {ty} L{W - X0 - 30} {ty}"      # starts before the first stop, parks past the last
+    s.car = (ty, path, 6.0, f'<g><rect x="-21" y="-8" width="42" height="16" rx="3" fill="{t["ink"]}"/>'
+                 f'<rect x="-16" y="-4" width="8" height="6" fill="{t["gold"]}"/><rect x="-4" y="-4" width="8" height="6" fill="{t["gold"]}"/><rect x="8" y="-4" width="8" height="6" fill="{t["gold"]}"/></g>')
     s.y += 12
     return S
 
@@ -254,7 +253,7 @@ def main():
             B.FOLD[0] = int(sec.y + 8)          # each opener draws in on its own, in about a second
             svg, H = B.render(sec, t, 0)
             assert not any(chr(c) in svg for c in (0x2013, 0x2014, 0x2015))
-            p = os.path.join(OUT, f"{sec.name}_{th}.svg"); open(p, "w").write(svg)
+            p = os.path.join(OUT, f"{sec.name}_{th}.svg"); open(p, "w", encoding="utf-8", newline="").write(svg)
             print(f"{sec.name}_{th}.svg  {H}px  {os.path.getsize(p) / 1024:.0f} KB")
 
 

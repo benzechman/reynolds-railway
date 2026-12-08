@@ -39,6 +39,7 @@ Added December 8, 2026, when more of the project's images were put in the README
 | Item | Why |
 |---|---|
 | Indiana Ave Five-Way slides 6 and 7 (the four improvements, results for the corridor) | Their AI concept images show people. The slides stay in the PDF in `slides/`. |
+| The two AI concept renders on Indiana Ave Five-Way slide 5 | One shows people on the crossings. Both were blanked in the README copy of the slide; the slide stays whole in the PDF in `slides/`. |
 | Design Review 1 slides 5 and 6, and the Kansas City photo on slide 7 | Outside photos (historic streetcar, transit systems elsewhere), some with people in them. |
 | Design Review 2 slides 7, 16 and 17 | Aerial photos with no visible credit. |
 | The station concept figure ("Reynolds Rail Station Figure") | Drawn over satellite imagery with no recorded source. |
@@ -64,4 +65,5 @@ Added December 8, 2026, when more of the project's images were put in the README
 | `media/map/map-overview-3d.jpg` | Three small place photos inside map labels painted over (sources not recorded). |
 | `media/map/map-the-grounds-sumo-check.jpg`, `media/map/map-downtown-alternatives-panel.jpg` | Cropped to leave out a railroad logo and place photos. |
 | `media/figures/dr1-light-rail-vs-streetcar-table.png` | Cut to the table; the slide's outside photo is not included. |
+| `media/figures/five-way-recommendation.png` | The two AI concept renders on the right of the slide were blanked and the slide trimmed to the plan. |
 | Other PDFs in `reports/` and `slides/` | Document metadata cleared, pages unchanged. `slides/design-review-1.pdf` is byte for byte the exported file. |

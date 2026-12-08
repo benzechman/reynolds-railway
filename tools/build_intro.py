@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the animated README intro (three SVG sections, light and dark).
 
-usage, from the repo root:  python3 tools/build_intro.py
+usage, from the repo root:  python tools/build_intro.py   (python3 on macOS or Linux)
 
 Reads   media/logo/reynolds-railway-logo.png   (pixel-art logo in the header)
         geo/corridor-a.geojson, geo/corridor-b.geojson   (pixel-art corridor map)
@@ -213,11 +213,9 @@ def content(t):
     for i, (x, y, on) in enumerate(M.marks):
         sx, sy = X0 + (x + 0.5) * M.scale, top + (y + 0.5) * M.scale
         s.t(sx + 13, str(i + 1), "nm", y=sy + 5)
-    # a streetcar that keeps riding Corridor A once the map has drawn in (SMIL, hidden until then)
+    # a streetcar that rides Corridor A once, after the map has drawn in, and stops at the downtown end (CSS offset-path)
     path = "M" + " L".join(f"{X0 + x:.1f} {top + y:.1f}" for x, y in M.path_a[::2] + [M.path_a[-1]])
-    s.car = (top + M.h, f'<rect class="car" x="-4.5" y="-4.5" width="9" height="9" fill="{t["ink"]}" stroke="{t["bg"]}" stroke-width="1.5" opacity="0">'
-             f'<set attributeName="opacity" to="1" begin="@B@s" fill="freeze"/>'
-             f'<animateMotion dur="16s" begin="@B@s" repeatCount="indefinite" keyPoints="0;1;1;0;0" keyTimes="0;0.44;0.5;0.94;1" calcMode="linear" path="{path}"/></rect>')
+    s.car = (top + M.h, path, 8.0, f'<rect x="-4.5" y="-4.5" width="9" height="9" fill="{t["ink"]}" stroke="{t["bg"]}" stroke-width="1.5"/>')
     tx = X0 + M.w + 34
     for (name, l1, l2), colkey in zip(CORRIDORS, ("gold", "lineb")):
         s.add(s.y, f'<g class="l" @D@><rect x="{tx}" y="{s.y - 11:.1f}" width="26" height="6" fill="{t[colkey]}"/><text class="b" x="{tx + 36}" y="{s.y:.1f}">{E(name)}</text></g>'); s.y += LH + 1
@@ -263,7 +261,8 @@ def render(sec, t, off):
 .scan{{fill:{t["gold"]};opacity:0;animation:scan {dur:.2f}s linear {T(off):.2f}s 1 both}}
 @keyframes scan{{0%{{transform:translateY(0);opacity:.85}}99%{{opacity:.85}}100%{{transform:translateY({H}px);opacity:0}}}}
 .cur{{animation:blink 1.1s steps(1) infinite}}@keyframes blink{{50%{{opacity:0}}}}
-@media (prefers-reduced-motion:reduce){{.l,.scan,.cur,.px{{animation:none}}.scan{{opacity:0}}.car{{display:none}}}}
+.car{{offset-distance:100%;offset-rotate:0deg}}@keyframes ride{{0%{{offset-distance:0%;opacity:0}}4%{{opacity:1}}100%{{offset-distance:100%;opacity:1}}}}
+@media (prefers-reduced-motion:reduce){{.l,.scan,.cur,.px,.car{{animation:none}}.scan{{opacity:0}}}}
 ''' + sec.xcss
     body = []
     for y, frag in sorted(sec.el, key=lambda e: e[0]):
@@ -272,7 +271,8 @@ def render(sec, t, off):
             frag = frag[:a] + f'style="animation-delay:{T(off + y):.2f}s;animation-duration:{g}s;animation-timing-function:steps({n})"' + frag[b + 1:]
         body.append(frag.replace("@D@", f'style="animation-delay:{T(off + y):.2f}s"'))
     if getattr(sec, "car", None):
-        y, frag = sec.car; body.append(frag.replace("@B@", f"{T(off + y) + 1.2:.2f}"))
+        y, path, dur, inner = sec.car
+        body.append(f'<g class="car" style="offset-path:path(&quot;{path}&quot;);animation:ride {dur:.1f}s linear {T(off + y) + 1.2:.2f}s 1 both">{inner}</g>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{E(sec.alt, {chr(34): "&quot;"})}">\n<style>{css}</style>\n'
             + "\n".join(body) + f'\n<rect class="scan" x="0" y="0" width="{W}" height="2" rx="1"/>\n</svg>'), H
 
@@ -284,11 +284,11 @@ def main():
         for sec in secs:
             svg, H = render(sec, t, off)
             assert not any(chr(c) in svg for c in (0x2013, 0x2014, 0x2015))
-            p = os.path.join(OUT, f"{sec.name}_{th}.svg"); open(p, "w").write(svg)
+            p = os.path.join(OUT, f"{sec.name}_{th}.svg"); open(p, "w", encoding="utf-8", newline="").write(svg)
             if th == "light": meta.append({"name": sec.name, "alt": sec.alt, "height": H})
             print(f"{sec.name}_{th}.svg  {H}px  {os.path.getsize(p) / 1024:.0f} KB"); off += H
     print("total", off, "px, scan ends at", round(T(off), 1), "s")
-    json.dump(meta, open(os.path.join(OUT, "intro.json"), "w"), indent=1)
+    json.dump(meta, open(os.path.join(OUT, "intro.json"), "w", encoding="utf-8", newline=""), indent=1)
 
 if __name__ == "__main__":
     main()

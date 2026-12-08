@@ -31,7 +31,7 @@ Cut from the documents in `reports/` and `slides/` so the README can show them. 
 | `tc3-downtown-why-4th-street.png` | Technical Check-In 3 slides, slide 2 | Corridor map view (see map/ below) |
 | `five-way-existing-problems.png` | Indiana Ave Five-Way slides, slide 2 | Bing Maps aerial, credited on the slide |
 | `five-way-screening-matrix.png` | Indiana Ave Five-Way slides, slide 4 | None |
-| `five-way-recommendation.png` | Indiana Ave Five-Way slides, slide 5 | Bing Maps aerial and two AI concept renders, both noted on the slide |
+| `five-way-recommendation.png` | Indiana Ave Five-Way slides, slide 5, without its two AI concept renders (they show people) | Bing Maps aerial, noted on the slide |
 | `five-way-title-corridor-b.png` | Indiana Ave Five-Way slides, slide 1 | Esri World Imagery and a Google Earth view from the corridor map's ride, both credited on the slide |
 | `five-way-alternatives-considered.png` | Indiana Ave Five-Way slides, slide 3 | The same Bing Maps aerial as slide 2, with design overlays |
 | `tc3-questions-for-the-panel.png` | Technical Check-In 3 slides, slide 3 | None |

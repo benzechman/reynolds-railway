@@ -10,7 +10,8 @@
 .scan{fill:#9e7e38;opacity:0;animation:scan 1.62s linear 3.58s 1 both}
 @keyframes scan{0%{transform:translateY(0);opacity:.85}99%{opacity:.85}100%{transform:translateY(341px);opacity:0}}
 .cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.l,.scan,.cur,.px{animation:none}.scan{opacity:0}.car{display:none}}
+.car{offset-distance:100%;offset-rotate:0deg}@keyframes ride{0%{offset-distance:0%;opacity:0}4%{opacity:1}100%{offset-distance:100%;opacity:1}}
+@media (prefers-reduced-motion:reduce){.l,.scan,.cur,.px,.car{animation:none}.scan{opacity:0}}
 </style>
 <g class="l" style="animation-delay:3.73s"><text class="lab" x="12" y="32.0">MY PART</text><line class="rl" x1="98.8" x2="908" y1="27.5" y2="27.5"/></g>
 <text class="l yr" style="animation-delay:3.90s" x="564.0" y="66.0">V/C, BUSIEST BLOCK</text>
