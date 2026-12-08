@@ -6,12 +6,138 @@
 
 <p align="center">
   <a href="https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G">Live corridor map</a> |
+  <a href="#what-the-project-is">The project in text</a> |
   <a href="#deliverables">Deliverables</a> |
   <a href="reports/">Reports</a> |
   <a href="slides/">Slides</a> |
   <a href="geo/">Route geometry</a> |
   <a href="analysis/route-solver/">Route solver</a>
 </p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/s1_routes_dark.svg"><img alt="01 Routes. Four concepts, one carried forward. Each is built on a corridor that already exists. A, University Pkwy: 3.5 mi, reaches 3 of 3 required hubs, rank total 8, carried forward. B, Reynolds Blvd and the rail line: 4.3 mi, 2 of 3, out at step 1. C, the loop: 7.9 mi, 3 of 3, rank total 12. D, Reynolda Road: not measured, 2 of 3, out at step 1. Source: conceptual design document, Figures 1 and 2. Pixel art of the four route option maps." src="assets/s1_routes_light.svg" width="100%"></picture>
+<p align="center">
+  <img src="media/route-options/option-a-university-parkway.jpg" width="24%" alt="Option A: University Parkway">
+  <img src="media/route-options/option-b-reynolds-blvd-rail-corridor.jpg" width="24%" alt="Option B: Reynolds Blvd and the rail corridor">
+  <img src="media/route-options/option-c-the-loop.jpg" width="24%" alt="Option C: the loop">
+  <img src="media/route-options/option-d-reynolda-road.jpg" width="24%" alt="Option D: Reynolda Road">
+</p>
+<p align="center"><sub>Options A, B, C and D, left to right, from the conceptual design work. Basemap credit: see <a href="media/README.md">media/README.md</a>.</sub></p>
+
+<p align="center">
+  <img src="media/figures/route-concepts-a-to-d.png" width="49%" alt="Four possible streetcar routes, Reynolda Campus to downtown Winston-Salem, with lengths and the required stops each one reaches">
+  <img src="media/figures/two-step-route-screen.png" width="49%" alt="Two-step screen: a must-have check on reaching all three stops, then a rank on four requirements. A totals 8 and is carried forward, C totals 12, B and D are out at step 1">
+</p>
+<p align="center"><sub>Conceptual design document, Figures 1 and 2: the four concepts, then the two-step screen. Only the concepts that reach all three required hubs are ranked.</sub></p>
+
+<p align="center">
+  <img src="media/figures/dr2-station-hubs-and-corridors.png" width="70%" alt="Design Review 2, Figure 1: map of the proposed station hubs and the initial selected corridors, Corridor A and Corridor B, with the inactive rail line">
+</p>
+<p align="center"><sub>Design Review 2 (team), slide 4: "proposed station hubs and initial selected corridors". Corridor A and Corridor B are the two lines in <a href="geo/">geo/</a>.</sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/s2_downtown_dark.svg"><img alt="02 Downtown. Which cross street. Corridor A has to cross downtown from Marshall St to Patterson Ave. Each block was graded 1 to 3 on six checks and the scores averaged by length. Cherry 2.67, 8th / MLK 2.51, 5th 2.46, 7th 2.46, 4th 2.43, chosen: lands at N Patterson, by the R-Line. Source: Design Review 2, slide 8. Pixel art of the corridor map's 3D view of the candidate streets." src="assets/s2_downtown_light.svg" width="100%"></picture>
+<p align="center">
+  <img src="media/figures/tc3-downtown-why-4th-street.png" width="53%" alt="Slide: Downtown, why 4th Street. Cross-town street scores out of 3">
+  <img src="media/map/map-downtown-candidate-streets-3d.jpg" width="43.5%" alt="Corridor map, 3D view of downtown: the chosen route in blue and the other candidate streets in red">
+</p>
+<p align="center"><sub>Left: Technical Check-In 3 slides, slide 2. Right: the candidate streets on the corridor map, chosen route in blue, the others in red, the active K-Line dashed.</sub></p>
+
+<p align="center">
+  <img src="media/map/map-downtown-alternatives-panel.jpg" width="47%" alt="Corridor map, Downtown alternatives panel: eleven routes ranked by their score, Cherry St first, 4th St marked as selected in version 1, over the 3D map of downtown">
+  <img src="media/figures/downtown-solver-result.png" width="51%" alt="Downtown solve: cost of each cross street at equal weights, and share of 10,000 random-weight runs won">
+</p>
+<p align="center"><sub>Left: the corridor map's Downtown alternatives panel. Right: the <a href="analysis/route-solver/">route solver</a> on the same crossing (conceptual design document, Figure 4). On traffic alone, 4th St never won.</sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/s3_traffic_dark.svg"><img alt="03 Traffic. University Pkwy past The Grounds. Built the traffic workbook and analyzed six University Parkway segments (4,212 m) with NCDOT counts. Found the busiest block at V/C 0.69 today, 1.38 with a lane removed, and 0.71 with the 2045 streetcar, so it can share the road. Peak flow 23,500 times 0.100 times 0.513 divided by 0.92 is 1,311 veh/h against a capacity of 1,900 veh/h. Chart, volume to capacity: today 0.69 LOS C; 2045 mixed traffic 0.95 LOS D; one lane given to the streetcar 1.38 LOS F; 2045 with the streetcar sharing the road 0.71 LOS C; 2045 with the streetcar in its own lane 0.91 LOS D. Sources: Technical Check-In 2 and Design Review 2, slide 7." src="assets/s3_traffic_light.svg" width="100%"></picture>
+<p align="center">
+  <img src="media/figures/tc3-traffic-at-the-grounds.png" width="49%" alt="Slide: Traffic at the Intersections. Peak-direction V/C at The Grounds: 0.69 today, 0.95 in 2045, 0.71 with the streetcar, 1.38 with a lane removed, 0.91 in 2045 with its own lane">
+  <img src="media/figures/vc-and-grade-by-block.png" width="49%" alt="Chart: Route A on University Parkway, V/C per block today and in the design year, in mixed traffic and with one lane given to the streetcar, and the grade of each block against the 6% limit">
+</p>
+<p align="center"><sub>Left: Technical Check-In 3 slides, slide 1. Right: conceptual design document, Figure 3, V/C and grade block by block along Route A.</sub></p>
+
+<p align="center">
+  <img src="media/figures/tc2-worked-numbers-the-grounds.png" width="62%" alt="Table from Technical Check-In 2: worked numbers for University Pkwy past The Grounds, segments A-02 and A-03, from peak-hour volume to V/C and control delay">
+</p>
+<p align="center"><sub>The worked numbers behind the headline, from <a href="reports/technical-check-in-2-traffic-workbook.pdf">Technical Check-In 2</a>.</sub></p>
+
+<p align="center">
+  <img src="media/map/map-the-grounds-3d.png" width="46.5%" alt="Corridor map, 3D view of University Pkwy at The Grounds with level of service markers at the signals">
+  <img src="media/map/map-delay-beam-university-pkwy.png" width="51.5%" alt="Corridor map, close view of a delay marker reading LOS D, 38 s">
+</p>
+<p align="center"><sub>The same results on the corridor map. The map marks them PRELIMINARY and "sample LOS, not Synchro output".</sub></p>
+
+<p align="center">
+  <img src="media/map/map-the-grounds-sumo-check.jpg" width="80%" alt="Corridor map, University Pkwy past The Grounds with level of service columns at the signals and markers for intersections checked in SUMO only; banner reads sample LOS, not Synchro output">
+</p>
+<p align="center"><sub>University Pkwy past The Grounds on the corridor map, with the intersections the map marks "SUMO only".</sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/s4_five_way_dark.svg"><img alt="04 Five-way intersection: Indiana Ave, N Patterson Ave and Inverness St NE on Corridor B. Proposed a five-way intersection redesign; led outreach and the schedule. Today: five legs, three signal phases on a 100 s cycle, car delay 24.6 s per vehicle (LOS C), streetcar wait 27.1 s per pass. Recommended design: four legs, two phases on a 70 s cycle, car delay 16.3 s per vehicle (LOS B), streetcar wait about 2.3 s. Screening score out of 5: simplify and square 4.30, realign to 90 degrees 3.80, roundabout 3.70, dedicated lane 3.00, signal priority only 2.90, no change 2.40. Source: Technical Check-In 4." src="assets/s4_five_way_light.svg" width="100%"></picture>
+<p align="center">
+  <img src="media/figures/five-way-title-corridor-b.png" width="49%" alt="Slide: Indiana Ave Five-Way, Corridor B. Route map from Reynolda Campus and a 3D view arriving at the five-way; 1.6 mi down Corridor B, 5 legs, 6,800 cars a day on Indiana Ave">
+  <img src="media/figures/five-way-existing-problems.png" width="49%" alt="Slide: Existing, five problems at one signal: 39 degree skew, Inverness St, slip lane, rail gate, driveway">
+</p>
+<p align="center"><sub>Indiana Ave Five-Way slides 1 and 2. Imagery as credited on each slide: Esri World Imagery and Google Earth on slide 1, Bing Maps aerial on slide 2.</sub></p>
+
+<p align="center">
+  <img src="media/figures/five-way-alternatives-considered.png" width="49%" alt="Slide: Alternatives considered: signal priority only, dedicated lane, roundabout, realign to 90 degrees, with the score out of 5 for each option">
+  <img src="media/figures/five-way-screening-matrix.png" width="49%" alt="Slide: Screening matrix of six options, simplify and square chosen at 4.30 out of 5">
+</p>
+<p align="center"><sub>Slides 3 and 4: what each other option would cost, then the weighted screening matrix. Slide 3 is drawn on the same aerial as slide 2.</sub></p>
+
+<p align="center">
+  <img src="media/figures/five-way-recommendation.png" width="70%" alt="Slide: Recommendation, simplify and square: plaza, streetcar first, short crossings, rail tie-in">
+</p>
+<p align="center"><sub>Slide 5, the recommendation. The slide's own note: Bing Maps aerial with design overlay, AI renders show the idea, not the exact site. All from the <a href="slides/technical-check-in-4-indiana-ave-five-way-slides.pdf">Technical Check-In 4 slides</a>.</sub></p>
+
+<a href="https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/s5_map_dark.svg"><img alt="05 The corridor map: Reynolds Railway Corridor Explorer. Both corridors in 2D and 3D, the station hubs, the traffic results by segment and intersection, and a ride along each corridor. Live corridor map: claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G. Pixel art of the map's ride view along Corridor A." src="assets/s5_map_light.svg" width="100%"></picture></a>
+<p align="center">
+  <img src="media/map/map-overview-3d.jpg" width="80%" alt="Corridor map, default 3D terrain view of both corridors from Reynolda Campus to downtown, with station markers and level of service chips at the signals">
+</p>
+<p align="center"><sub>The corridor map's default 3D view: Corridor A along University Pkwy, Corridor B along the rail line, meeting downtown. The traffic bar is marked PRELIMINARY.</sub></p>
+
+<p align="center">
+  <img src="media/map/map-reynolda-campus-station.png" width="62%" alt="Corridor map, 3D view near the Wake Forest Reynolda Campus station at the start of Corridor A">
+  <img src="media/map/map-ride-view-phone.png" width="23%" alt="Corridor map on a phone: ride view along Corridor A">
+</p>
+<p align="center"><sub>Left: near the Reynolda Campus station, the start of Corridor A. Right: the ride view on a phone.</sub></p>
+
+<p align="center">
+  <img src="media/rides/corridor-a-ride-preview.webp" width="49%" alt="Ride along Corridor A, Google Earth Studio render">
+  <img src="media/rides/corridor-b-ride-preview.webp" width="49%" alt="Ride along Corridor B, Google Earth Studio render">
+</p>
+<p align="center"><sub>Seven seconds of each corridor's ride-through, Corridor A on the left, Corridor B on the right.</sub></p>
+
+<p align="center">
+  <img src="media/rides/corridor-a-ride-poster.jpg" width="49%" alt="Still from the Corridor A ride: the route line in blue down University Parkway, seen from above">
+  <img src="media/rides/corridor-b-ride-poster.jpg" width="49%" alt="Still from the Corridor B ride: the route line in gold along the corridor, seen from above">
+</p>
+<p align="center"><sub>One still frame from each ride. Imagery: Google Earth (rendered in Google Earth Studio).</sub></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/s6_deliverables_dark.svg"><img alt="06 Deliverables, Fall 2026, in order: Sep 28 2026, Design Review 1, team; Oct 21 2026, Check-In 2, mine; Nov 9 2026, Design Review 2, team; Nov 17 2026, Check-In 4, mine; Nov 20 2026, Route solver, mine; Nov 22 2026, Concept design, mine. The Technical Check-In 3 slides, the corridor map and the route geometry are from November 2026. Pixel art of a streetcar line with a stop for each." src="assets/s6_deliverables_light.svg" width="100%"></picture>
+<p align="center">
+  <img src="media/figures/dr1-transit-challenges.png" width="49%" alt="Design Review 1, slide 3: current public transportation challenges. 1.3% of Winston-Salem residents currently use the bus system">
+  <img src="media/figures/dr1-our-proposal.png" width="49%" alt="Design Review 1, slide 8: our proposal. 5 stations, campus-to-downtown corridor, CAF Urbos 3 streetcar">
+</p>
+<p align="center"><sub>Design Review 1 (team, September 28, 2026), slides 3 and 8: the gap, then the proposal.</sub></p>
+
+<p align="center">
+  <img src="media/figures/dr1-light-rail-vs-streetcar-table.png" width="40%" alt="Design Review 1, slide 7, Table 1: light rail against streetcar on purpose, line length, right-of-way, stop spacing, vehicle, riders, speed, curve and grade, and cost per mile">
+  <img src="media/figures/dr1-system-requirements.png" width="58%" alt="Design Review 1, slide 9: system requirements under accessibility, technical requirements, environmental, and socioeconomic impacts">
+</p>
+<p align="center"><sub>Design Review 1, slide 7 (the comparison table only; the slide's outside photo is left off) and slide 9, the design limits.</sub></p>
+
+<p align="center">
+  <img src="media/figures/dr2-rail-reuse-track-costs.png" width="49%" alt="Design Review 2, slide 11: reusing the rail line cuts track costs by 86%. New embedded street track $13.2M, new track on the old rail bed $8.3M, rehabilitating the existing R-Line $1.9M">
+  <img src="media/figures/dr2-on-street-parking-losses.png" width="49%" alt="Design Review 2, slide 9: on-street parking spots lost on each road the streetcar would use, with a map of downtown parking">
+</p>
+<p align="center"><sub>Design Review 2 (team, November 9, 2026), slides 11 and 9: the cost case for the old rail bed, and on-street parking losses.</sub></p>
+
+<p align="center">
+  <img src="media/figures/dr2-environmental-matrix.png" width="49%" alt="Design Review 2, Appendix B: environmental matrix scoring four corridors on flood risk, wildlife and plants, and right-of-way and impervious surface">
+  <img src="media/figures/tc3-questions-for-the-panel.png" width="49%" alt="Technical Check-In 3 slides, slide 3: questions for the panel on the Wake Forest entrance, 4th St and Patterson, The Grounds, and the southern tier">
+</p>
+<p align="center"><sub>Left: Design Review 2, Appendix B (team). Right: the questions the Technical Check-In 3 slides put to the panel.</sub></p>
+
+---
 
 ## What the project is
 
@@ -38,22 +164,7 @@ Four route concepts link Reynolda Campus and Wake Downtown, each built on a corr
 | **C** | The loop, A and B joined | 7.9 mi | Pass, 3 of 3 | 12 |
 | **D** | Reynolda Road past Hanes Park | not measured | Fail, 2 of 3 (misses The Grounds as drawn) | 13, out at step 1 |
 
-<p align="center">
-  <img src="media/route-options/option-a-university-parkway.jpg" width="24%" alt="Option A: University Parkway">
-  <img src="media/route-options/option-b-reynolds-blvd-rail-corridor.jpg" width="24%" alt="Option B: Reynolds Blvd and the rail corridor">
-  <img src="media/route-options/option-c-the-loop.jpg" width="24%" alt="Option C: the loop">
-  <img src="media/route-options/option-d-reynolda-road.jpg" width="24%" alt="Option D: Reynolda Road">
-</p>
-<p align="center"><sub>Options A, B, C and D, left to right. Basemap credit: see <a href="media/README.md">media/README.md</a>.</sub></p>
-
 The screen runs in two steps. The requirement to reach Reynolda Campus, The Grounds and Wake Downtown (SR-01) is a gate, and only the concepts that pass it are ranked on traffic capacity kept, travel time, grade and geometry, and community and historic impact.
-
-<p align="center">
-  <img src="media/figures/route-concepts-a-to-d.png" width="80%" alt="Four possible streetcar routes, Reynolda Campus to downtown Winston-Salem, with lengths and the required stops each one reaches">
-</p>
-<p align="center">
-  <img src="media/figures/two-step-route-screen.png" width="80%" alt="Two-step screen: a must-have check on reaching all three stops, then a rank on four requirements. A totals 8 and is carried forward, C totals 12, B and D are out at step 1">
-</p>
 
 The document's own conclusion, quoted: "A is the concept I carry forward, with one open flag. A terrain check with USGS 3DEP elevation data read 7.5% and 8.0% over the steepest 200 m of the two descent blocks toward downtown, above the 6% SR-08 limit." It adds that "A needs survey grades before it is final, and a short spur that brings B to The Grounds is worth testing as a rival."
 
@@ -72,15 +183,6 @@ Corridor A has to cross downtown from Marshall St to Patterson Ave. Each block w
 | **4th** | 2.43 | **Chosen.** Lands at N Patterson, by the R-Line |
 
 Source: Design Review 2, slide 8. The [route solver](analysis/route-solver/) then treats the same crossing as a shortest-path problem. It disagrees with the choice on traffic grounds alone, and the conceptual design document says so: "MLK/8th St came out lowest (Z = 0.226), and 4th St, the street we chose, came fourth (0.255). In 10,000 runs with random weights on the six checks, 4th St never won. Ultimately, traffic alone does not justify 4th St. We chose it for the destinations along it and its short run on Patterson Ave to the rail connector".
-
-<p align="center">
-  <img src="media/figures/tc3-downtown-why-4th-street.png" width="53%" alt="Slide: Downtown, why 4th Street. Cross-town street scores out of 3">
-  <img src="media/map/map-downtown-candidate-streets-3d.jpg" width="43.5%" alt="Corridor map, 3D view of downtown: the chosen route in blue and the other candidate streets in red">
-</p>
-<p align="center"><sub>Right: downtown candidate streets from the corridor map, 3D view. Chosen route in blue, other candidates in red, the active K-Line dashed.</sub></p>
-<p align="center">
-  <img src="media/figures/downtown-solver-result.png" width="80%" alt="Downtown solve: cost of each cross street at equal weights, and share of 10,000 random-weight runs won">
-</p>
 
 ## Traffic analysis: headline results
 
@@ -104,16 +206,6 @@ How the workbook gets there ([Technical Check-In 2](reports/technical-check-in-2
 - Delay is the HCM control-delay equation on a 100 s cycle. LOS D or better counts as acceptable.
 - The 2045 streetcar case counts people, not cars ([Technical Check-In 3 slides](slides/technical-check-in-3-traffic-slides.pdf)): one Urbos 3 carries 150 riders, cars removed = riders ÷ 2, so a streetcar every 10 minutes removes 450 cars/h. The slide labels this the best case: full trains, every rider a former driver.
 
-<p align="center">
-  <img src="media/figures/tc3-traffic-at-the-grounds.png" width="49%" alt="Slide: Traffic at the Intersections. Peak-direction V/C at The Grounds: 0.69 today, 0.95 in 2045, 0.71 with the streetcar, 1.38 with a lane removed, 0.91 in 2045 with its own lane">
-  <img src="media/figures/vc-and-grade-by-block.png" width="49%" alt="Chart: Route A on University Parkway, V/C per block today and in the design year, in mixed traffic and with one lane given to the streetcar, and the grade of each block against the 6% limit">
-</p>
-<p align="center">
-  <img src="media/map/map-the-grounds-3d.png" width="46.5%" alt="Corridor map, 3D view of University Pkwy at The Grounds with level of service markers at the signals">
-  <img src="media/map/map-delay-beam-university-pkwy.png" width="51.5%" alt="Corridor map, close view of a delay marker reading LOS D, 38 s">
-</p>
-<p align="center"><sub>Bottom row: the same results on the corridor map. The map marks them PRELIMINARY and "sample LOS, not Synchro output".</sub></p>
-
 Limits the documents state themselves:
 
 - The City had not yet provided turning-movement counts, so turning volumes are estimated from each leg's AADT with the Furness method (NCHRP Report 765). Synchro had not been run.
@@ -136,31 +228,11 @@ The intersection is where Indiana Ave, N Patterson Ave and Inverness St NE meet 
 
 Six options were screened in a weighted matrix (streetcar delay 25%, car delay 20%, conflict points 20%, cost 15%, freight line 10%, land 10%): simplify and square 4.30, realign to 90° 3.80, roundabout 3.70, dedicated lane 3.00, signal priority only 2.90, no change 2.40. The roundabout had the lowest car delay (12.3 s) but fails at the railroad, because the 240 ft between the node and the gate stores 19 cars. The document's stated limits: planning-level results, an estimated volume on Patterson north, order of magnitude costs, Synchro not run yet.
 
-<p align="center">
-  <img src="media/figures/five-way-existing-problems.png" width="49%" alt="Slide: Existing, five problems at one signal: 39 degree skew, Inverness St, slip lane, rail gate, driveway">
-  <img src="media/figures/five-way-screening-matrix.png" width="49%" alt="Slide: Screening matrix of six options, simplify and square chosen at 4.30 out of 5">
-</p>
-<p align="center">
-  <img src="media/figures/five-way-recommendation.png" width="70%" alt="Slide: Recommendation, simplify and square: plaza, streetcar first, short crossings, rail tie-in">
-</p>
-<p align="center"><sub>From the <a href="slides/technical-check-in-4-indiana-ave-five-way-slides.pdf">Technical Check-In 4 slides</a>. The slide's own note: Bing Maps aerial with design overlay, AI renders show the idea, not the exact site.</sub></p>
-
 ## The corridor map
 
 **[Open the live Reynolds Railway Corridor Explorer](https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G)**: both corridors in 2D and 3D, the station hubs, the traffic results by segment and intersection, and a ride along each corridor. A saved copy of the page's HTML is in [`map/`](map/), with notes on what the copy does and does not include.
 
-<p align="center">
-  <img src="media/map/map-reynolda-campus-station.png" width="62%" alt="Corridor map, 3D view near the Wake Forest Reynolda Campus station at the start of Corridor A">
-  <img src="media/map/map-ride-view-phone.png" width="23%" alt="Corridor map on a phone: ride view along Corridor A">
-</p>
-
-Each corridor also has a ride-through rendered in Google Earth Studio. The previews below are seven seconds of each.
-
-<p align="center">
-  <img src="media/rides/corridor-a-ride-preview.webp" width="49%" alt="Ride along Corridor A, Google Earth Studio render">
-  <img src="media/rides/corridor-b-ride-preview.webp" width="49%" alt="Ride along Corridor B, Google Earth Studio render">
-</p>
-<p align="center"><sub>Imagery: Google Earth (rendered in Google Earth Studio). Corridor A on the left, Corridor B on the right.</sub></p>
+Each corridor also has a ride-through rendered in Google Earth Studio. Seven-second previews and a still of each are in the pictures above, under 05.
 
 ## My part and the team's
 
@@ -207,10 +279,10 @@ The full list of what was held back, and why, is in [LEFT_OUT.md](LEFT_OUT.md).
 | [`reports/`](reports/) | Written submissions as PDF |
 | [`slides/`](slides/) | Review decks and check-in slides as PDF |
 | [`map/`](map/) | Saved HTML of the corridor map and a note linking the live page |
-| [`media/`](media/) | Team logo, route option maps, figures, map screenshots, ride previews, with credits |
+| [`media/`](media/) | Team logo, route option maps, figures cut from the slides and reports, map screenshots, ride previews and stills, with credits |
 | [`geo/`](geo/) | Corridor A and B as KML, GPX and GeoJSON |
 | [`analysis/route-solver/`](analysis/route-solver/) | The downtown shortest-path solver |
-| [`assets/`](assets/), [`tools/`](tools/) | The animated header of this page and the script that draws it |
+| [`assets/`](assets/), [`tools/`](tools/) | The animated header and section openers of this page, and the two scripts that draw them |
 
 ## Sources and credits
 
@@ -218,7 +290,8 @@ The full list of what was held back, and why, is in [LEFT_OUT.md](LEFT_OUT.md).
 - Methods: NCDOT Capacity Analysis Guidelines (March 2022); Highway Capacity Manual 2000, chapter 16; NCHRP Report 765 for the Furness method. Full reference lists are at the end of each document in `reports/`.
 - Route geometry follows OpenStreetMap street geometry: © OpenStreetMap contributors, Open Database License.
 - Corridor map imagery, as credited on the map itself: USDA NAIP and USGS The National Map; streets © OpenStreetMap; terrain from USGS 3DEP.
-- Ride previews: Google Earth, rendered in Google Earth Studio.
+- Ride previews and stills: Google Earth, rendered in Google Earth Studio.
+- Figures cut from the slides keep the imagery credits printed on them: Bing Maps aerial, Esri World Imagery and Google Earth on the Technical Check-In 4 slides.
 - Image by image credits are in [media/README.md](media/README.md).
 
-The header of this page is drawn by [`tools/build_intro.py`](tools/build_intro.py) from the logo in `media/` and the lines in `geo/`. Run `python3 tools/build_intro.py` from the repository root to rebuild it.
+The header of this page is drawn by [`tools/build_intro.py`](tools/build_intro.py) from the logo in `media/` and the lines in `geo/`; the six section openers (01 to 06) are drawn by [`tools/build_sections.py`](tools/build_sections.py) from the numbers in the documents and pixel copies of images in `media/`. Run `python3 tools/build_intro.py` and `python3 tools/build_sections.py` from the repository root to rebuild them.

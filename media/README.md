@@ -32,6 +32,20 @@ Cut from the documents in `reports/` and `slides/` so the README can show them. 
 | `five-way-existing-problems.png` | Indiana Ave Five-Way slides, slide 2 | Bing Maps aerial, credited on the slide |
 | `five-way-screening-matrix.png` | Indiana Ave Five-Way slides, slide 4 | None |
 | `five-way-recommendation.png` | Indiana Ave Five-Way slides, slide 5 | Bing Maps aerial and two AI concept renders, both noted on the slide |
+| `five-way-title-corridor-b.png` | Indiana Ave Five-Way slides, slide 1 | Esri World Imagery and a Google Earth view from the corridor map's ride, both credited on the slide |
+| `five-way-alternatives-considered.png` | Indiana Ave Five-Way slides, slide 3 | The same Bing Maps aerial as slide 2, with design overlays |
+| `tc3-questions-for-the-panel.png` | Technical Check-In 3 slides, slide 3 | None |
+| `tc2-worked-numbers-the-grounds.png` | Technical Check-In 2, page 2, the worked numbers table | Data: NCDOT AADT |
+| `dr1-transit-challenges.png` | Design Review 1 (team), slide 3 | None |
+| `dr1-light-rail-vs-streetcar-table.png` | Design Review 1 (team), slide 7, the table only | None. The slide's Kansas City streetcar photo, credited on the slide to an outside source, is cropped off |
+| `dr1-our-proposal.png` | Design Review 1 (team), slide 8 | None |
+| `dr1-system-requirements.png` | Design Review 1 (team), slide 9 | None |
+| `dr2-station-hubs-and-corridors.png` | Design Review 2 (team), slide 4, Figure 1 | A street basemap with no credit on the slide, the same light gray style as the route option maps |
+| `dr2-on-street-parking-losses.png` | Design Review 2 (team), slide 9 | ArcGIS parking map of downtown, as labeled on the slide |
+| `dr2-rail-reuse-track-costs.png` | Design Review 2 (team), slide 11 | None |
+| `dr2-environmental-matrix.png` | Design Review 2 (team), slide 20, Appendix B | None |
+
+Figures wider than 1600 px were scaled down to 1600 px on December 8, 2026; nothing else about them changed.
 
 ## map/
 
@@ -44,6 +58,9 @@ Screenshots of the [Reynolds Railway Corridor Explorer](https://claude.ai/artifa
 | `map-delay-beam-university-pkwy.png` | Close view of one delay marker |
 | `map-downtown-candidate-streets-3d.jpg` | Downtown candidate streets, chosen route in blue |
 | `map-ride-view-phone.png` | Ride view along Corridor A on a phone |
+| `map-overview-3d.jpg` | The default 3D view of both corridors, captured December 6, 2026. Three small place photos inside map labels (The Grounds, A + B join, Reynolds Building) were painted over, because their sources were not recorded |
+| `map-the-grounds-sumo-check.jpg` | University Pkwy past The Grounds, with the "SUMO only" markers. Cropped to leave out a railroad logo and an empty photo label at the top |
+| `map-downtown-alternatives-panel.jpg` | The Downtown alternatives panel over the 3D downtown, captured December 6, 2026. Cropped on the right to leave out two place photos |
 
 Credit, as shown on the map: terrain from USGS 3DEP; streets, paths and building footprints © OpenStreetMap contributors (Open Database License); aerial imagery, where visible, USDA NAIP.
 
@@ -52,6 +69,6 @@ Credit, as shown on the map: terrain from USGS 3DEP; streets, paths and building
 | File | What it is | Credit |
 |---|---|---|
 | `corridor-a-ride-preview.webp`, `corridor-b-ride-preview.webp` | Seven-second animated previews of the two corridor rides, 720 x 406 | Imagery: Google Earth (rendered in Google Earth Studio). The "Google Earth" stamp in the corner of each frame must stay visible. |
-| `corridor-a-ride-poster.jpg`, `corridor-b-ride-poster.jpg` | One still frame of each ride, 1280 x 720 | Same |
+| `corridor-a-ride-poster.jpg`, `corridor-b-ride-poster.jpg` | One still frame of each ride, 1280 x 720, shown in the README | Same |
 
 The full ride videos are over 100 MB each and are not in the repository.

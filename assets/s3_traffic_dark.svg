@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="433" viewBox="0 0 920 433" role="img" aria-label="03 Traffic. University Pkwy past The Grounds. Built the traffic workbook and analyzed six University Parkway segments (4,212 m) with NCDOT counts. Found the busiest block at V/C 0.69 today, 1.38 with a lane removed, and 0.71 with the 2045 streetcar, so it can share the road. Peak flow 23,500 times 0.100 times 0.513 divided by 0.92 is 1,311 veh/h against a capacity of 1,900 veh/h. Chart, volume to capacity: today 0.69 LOS C; 2045 mixed traffic 0.95 LOS D; one lane given to the streetcar 1.38 LOS F; 2045 with the streetcar sharing the road 0.71 LOS C; 2045 with the streetcar in its own lane 0.91 LOS D. Sources: Technical Check-In 2 and Design Review 2, slide 7.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre;font-size:16px;fill:#c9d1d9}
+.name{font-size:40px;font-weight:800;letter-spacing:2px}.org{font-size:20px;font-weight:700}
+.lab{font-size:13px;font-weight:700;letter-spacing:2.5px;fill:#cfb53b}.rl{stroke:#30363d;stroke-width:1}
+.yr{font-size:11.5px;font-weight:700;letter-spacing:1.5px;fill:#cfb53b}
+.k{fill:#d4b55a;font-weight:700}.v{fill:#79c0ff}.g{fill:#cfb53b}.mu{fill:#8b949e;font-size:14.5px}.b{font-weight:700}
+.sm{font-size:12.5px;fill:#8b949e}.nm{font-size:13px;font-weight:800;fill:#d4b55a}
+.px{image-rendering:pixelated;animation:grow 1.6s both}@keyframes grow{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.l{animation:in .45s ease-out both}@keyframes in{from{opacity:0}to{opacity:1}}
+.scan{fill:#cfb53b;opacity:0;animation:scan 1.10s linear 0.00s 1 both}
+@keyframes scan{0%{transform:translateY(0);opacity:.85}99%{opacity:.85}100%{transform:translateY(433px);opacity:0}}
+.cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.scan,.cur,.px{animation:none}.scan{opacity:0}.car{display:none}}
+.num{font-size:44px;font-weight:800;fill:#cfb53b;letter-spacing:1px}.hd{font-size:22px;font-weight:700}.tile{font-size:15px;font-weight:800;fill:#0d1117;paint-order:stroke;stroke:#c9d1d9;stroke-width:4px}.b2{font-size:14px;font-weight:700}</style>
+<g class="l" style="animation-delay:0.07s"><text class="num" x="12" y="40.0">03</text><text class="lab" x="78" y="39.0">TRAFFIC</text><line class="rl" x1="164.8" x2="908" y1="34.5" y2="34.5"/></g>
+<text class="l hd" style="animation-delay:0.20s" x="12.0" y="78.0">University Pkwy past The Grounds</text>
+<text class="l yr" style="animation-delay:0.25s" x="520.0" y="98.0">V/C, PEAK DIRECTION</text>
+<text class="l " style="animation-delay:0.28s" x="12.0" y="112.0"><tspan class="g b">&gt; </tspan>Built the traffic workbook and analyzed six</text>
+<image class="px" style="animation-delay:0.31s;animation-duration:1.2s;animation-timing-function:steps(71)" x="520.0" y="118.0" width="384" height="213" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAABHCAYAAADP00/HAAABAUlEQVR42u3aoRHCMBSA4ZTrcWyCrGQGJCswASPUYyrQrIDEwyEqI+sZAlcsmlbAy/e5CkTDz7uQS0oAAAAAFKGK/oJ9HsYpn98069BrtPAbKFsd/QWb9uBbNgEQAAJAAAgAASAABIAAEIAAEAACQACUGECfh/Hz0kS059x2Kbdd+vY5+vqEvxH02m0n3QhaXa6VCyHJVS17AEyAOd3uD6v/A5PTBDAB+CdzT04TwCYQASAABIAA8DeQVNLRdu2M3gRgBsvnPkYAzuhtAhEAAkAACAABIAAEgAAQAAJAAAgAASAABIAAEAACQAAIAAEgAASAABAAAuCnVcfTebQM5XoDmPH0h6XJ1AcAAAAASUVORK5CYII="/>
+<text class="l b" style="animation-delay:0.31s" x="712.0" y="123.0" text-anchor="middle">1.38</text>
+<text class="l " style="animation-delay:0.35s" x="31.3" y="136.0">University Parkway segments (4,212 m) with NCDOT</text>
+<text class="l " style="animation-delay:0.41s" x="31.3" y="160.0">counts.</text>
+<text class="l b" style="animation-delay:0.46s" x="634.0" y="180.0" text-anchor="middle">0.95</text>
+<text class="l b" style="animation-delay:0.47s" x="868.0" y="186.0" text-anchor="middle">0.91</text>
+<text class="l " style="animation-delay:0.48s" x="12.0" y="188.0"><tspan class="g b">&gt; </tspan>Found the busiest block at V/C 0.69 today, 1.38</text>
+<text class="l sm" style="animation-delay:0.51s" x="514.0" y="200.0" text-anchor="end">1.00</text>
+<text class="l " style="animation-delay:0.54s" x="31.3" y="212.0">with a lane removed, and 0.71 with the 2045</text>
+<text class="l b" style="animation-delay:0.54s" x="790.0" y="213.0" text-anchor="middle">0.71</text>
+<text class="l b" style="animation-delay:0.55s" x="556.0" y="216.0" text-anchor="middle">0.69</text>
+<text class="l " style="animation-delay:0.60s" x="31.3" y="236.0">streetcar, so it can share the road.</text>
+<text class="l yr" style="animation-delay:0.69s" x="12.0" y="272.0">PEAK FLOW, BUSIEST BLOCK</text>
+<text class="l v" style="animation-delay:0.75s" x="12.0" y="296.0">23,500 × 0.100 × 0.513 ÷ 0.92</text>
+<text class="l v b" style="animation-delay:0.81s" x="12.0" y="318.0">= 1,311 veh/h of 1,900 veh/h</text>
+<text class="l sm" style="animation-delay:0.87s" x="12.0" y="344.0">Technical Check-In 2; Design Review 2, slide 7.</text>
+<text class="l sm" style="animation-delay:0.89s" x="556.0" y="349.0" text-anchor="middle">today</text>
+<text class="l sm" style="animation-delay:0.89s" x="634.0" y="349.0" text-anchor="middle">2045</text>
+<text class="l sm" style="animation-delay:0.89s" x="712.0" y="349.0" text-anchor="middle">lane</text>
+<text class="l sm" style="animation-delay:0.89s" x="790.0" y="349.0" text-anchor="middle">2045 +</text>
+<text class="l sm" style="animation-delay:0.89s" x="868.0" y="349.0" text-anchor="middle">own</text>
+<text class="l sm b" style="animation-delay:0.93s" x="556.0" y="366.0" text-anchor="middle">LOS C</text>
+<text class="l sm b" style="animation-delay:0.93s" x="634.0" y="366.0" text-anchor="middle">LOS D</text>
+<text class="l sm b" style="animation-delay:0.93s" x="712.0" y="366.0" text-anchor="middle">LOS F</text>
+<text class="l sm b" style="animation-delay:0.93s" x="790.0" y="366.0" text-anchor="middle">LOS C</text>
+<text class="l sm b" style="animation-delay:0.93s" x="868.0" y="366.0" text-anchor="middle">LOS D</text>
+<text class="l sm" style="animation-delay:0.99s" x="520.0" y="389.0">lane = one lane given up today; 2045 + = streetcar</text>
+<text class="l sm" style="animation-delay:1.03s" x="520.0" y="407.0">sharing the road; own = streetcar in its own lane</text>
+<rect class="scan" x="0" y="0" width="920" height="2" rx="1"/>
+</svg>
