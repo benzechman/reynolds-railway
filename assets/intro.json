@@ -1,0 +1,17 @@
+[
+ {
+  "name": "01_intro",
+  "alt": "Reynolds Railway: Winston-Salem Streetcar Study. Senior capstone, team of four, Fall 2026. For my senior capstone, my team of four is studying the feasibility of a five-station electric streetcar network linking Wake Forest's campuses, the Innovation Quarter, and healthcare hubs, with the City of Winston-Salem's Department of Transportation as our primary stakeholder. The project answers a transit system that only 1.3% of residents currently use.",
+  "height": 320
+ },
+ {
+  "name": "02_corridors",
+  "alt": "The corridors, drawn from the route geometry in this repository. Corridor A: University Pkwy, Wake Forest Reynolda Campus to the R-Line wye, 3.71 mi as drawn on the corridor map. Corridor B: Reynolds Blvd, Indiana Ave and the NCDOT R-Line, to the A + B wye, 4.22 mi as drawn on the corridor map. Station hubs: Wake Forest Reynolda Campus; The Grounds; Innovation Quarter; Union Station at Winston-Salem State University; Atrium Health Wake Forest Baptist Medical Center. Live corridor map: claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G",
+  "height": 521
+ },
+ {
+  "name": "03_my_part",
+  "alt": "My part. Built the traffic workbook and analyzed six University Parkway segments (4,212 m) with NCDOT counts. Found the busiest block at V/C 0.69 today, 1.38 with a lane removed, and 0.71 with the 2045 streetcar, so it can share the road. Proposed a five-way intersection redesign; led outreach and the schedule. Chart: volume to capacity on the busiest block, 0.69 today, 1.38 with a lane removed, 0.71 with the 2045 streetcar, against a line at 1.00.",
+  "height": 341
+ }
+]

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="341" viewBox="0 0 920 341" role="img" aria-label="My part. Built the traffic workbook and analyzed six University Parkway segments (4,212 m) with NCDOT counts. Found the busiest block at V/C 0.69 today, 1.38 with a lane removed, and 0.71 with the 2045 streetcar, so it can share the road. Proposed a five-way intersection redesign; led outreach and the schedule. Chart: volume to capacity on the busiest block, 0.69 today, 1.38 with a lane removed, 0.71 with the 2045 streetcar, against a line at 1.00.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;white-space:pre;font-size:16px;fill:#c9d1d9}
+.name{font-size:40px;font-weight:800;letter-spacing:2px}.org{font-size:20px;font-weight:700}
+.lab{font-size:13px;font-weight:700;letter-spacing:2.5px;fill:#cfb53b}.rl{stroke:#30363d;stroke-width:1}
+.yr{font-size:11.5px;font-weight:700;letter-spacing:1.5px;fill:#cfb53b}
+.k{fill:#d4b55a;font-weight:700}.v{fill:#79c0ff}.g{fill:#cfb53b}.mu{fill:#8b949e;font-size:14.5px}.b{font-weight:700}
+.sm{font-size:12.5px;fill:#8b949e}.nm{font-size:13px;font-weight:800;fill:#d4b55a}
+.px{image-rendering:pixelated;animation:grow 1.6s both}@keyframes grow{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
+.l{animation:in .45s ease-out both}@keyframes in{from{opacity:0}to{opacity:1}}
+.scan{fill:#cfb53b;opacity:0;animation:scan 1.62s linear 3.58s 1 both}
+@keyframes scan{0%{transform:translateY(0);opacity:.85}99%{opacity:.85}100%{transform:translateY(341px);opacity:0}}
+.cur{animation:blink 1.1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.scan,.cur,.px{animation:none}.scan{opacity:0}.car{display:none}}
+</style>
+<g class="l" style="animation-delay:3.73s"><text class="lab" x="12" y="32.0">MY PART</text><line class="rl" x1="98.8" x2="908" y1="27.5" y2="27.5"/></g>
+<text class="l yr" style="animation-delay:3.90s" x="564.0" y="66.0">V/C, BUSIEST BLOCK</text>
+<text class="l " style="animation-delay:3.90s" x="12.0" y="68.0"><tspan class="g b">&gt; </tspan>Built the traffic workbook and analyzed six</text>
+<image class="px" style="animation-delay:3.99s;animation-duration:1.2s;animation-timing-function:steps(67)" x="564.0" y="82.0" width="336" height="201" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAHAAAABDCAYAAABEDoFIAAAA6UlEQVR42u3bIQ7CMBiA0Y4shJsgJzkDkitwAo4wj5lAcwUkHoKYrJznELhhCXoj/cP7XM3S9a3JkqYpSZIkBayKMtE+D+Mcz9006yoy4MI3HLs6ykSb9kDLDgQogAIogAAFUAABWgKAAiiAAAVQvwfs8zB+HpaWPs5tl3LbpanG0d7/exzmNPq1285yIr+6XJ3IC6AAAhRAARRAgAIogAKY3I1QKvq2VO06lx34ly2f+7IBb/cHJT8xAiiAAAVQAAUQoAAKoAACFEABBGgJAAqgAAIUQAEUQIACKIACCFClVx1P59EyxO0NgXTJO6efuUoAAAAASUVORK5CYII="/>
+<text class="l b" style="animation-delay:4.00s" x="723.0" y="89.0" text-anchor="middle">1.38</text>
+<text class="l " style="animation-delay:4.02s" x="31.3" y="92.0">University Parkway segments (4,212 m) with NCDOT</text>
+<text class="l " style="animation-delay:4.13s" x="31.3" y="116.0">counts.</text>
+<text class="l sm" style="animation-delay:4.26s" x="902.0" y="142.0" text-anchor="end">1.00</text>
+<text class="l " style="animation-delay:4.27s" x="12.0" y="145.0"><tspan class="g b">&gt; </tspan>Found the busiest block at V/C 0.69 today, 1.38 with</text>
+<text class="l " style="animation-delay:4.39s" x="31.3" y="169.0">a lane removed, and 0.71 with the 2045 streetcar, so</text>
+<text class="l b" style="animation-delay:4.43s" x="831.0" y="179.0" text-anchor="middle">0.71</text>
+<text class="l b" style="animation-delay:4.45s" x="615.0" y="182.0" text-anchor="middle">0.69</text>
+<text class="l " style="animation-delay:4.50s" x="31.3" y="193.0">it can share the road.</text>
+<text class="l " style="animation-delay:4.64s" x="12.0" y="222.0"><tspan class="g b">&gt; </tspan>Proposed a five-way intersection redesign; led</text>
+<text class="l " style="animation-delay:4.75s" x="31.3" y="246.0">outreach and the schedule.</text>
+<text class="l sm" style="animation-delay:5.01s" x="615.0" y="301.0" text-anchor="middle">today</text>
+<text class="l sm" style="animation-delay:5.01s" x="723.0" y="301.0" text-anchor="middle">lane removed</text>
+<text class="l sm" style="animation-delay:5.01s" x="831.0" y="301.0" text-anchor="middle">2045 streetcar</text>
+<text class="l " style="animation-delay:5.12s" x="12.0" y="323.0"><tspan class="g b">ben@zechman</tspan><tspan class="mu">:~$ </tspan><tspan class="cur">&#9608;</tspan></text>
+<rect class="scan" x="0" y="0" width="920" height="2" rx="1"/>
+</svg>
