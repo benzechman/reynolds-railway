@@ -61,9 +61,9 @@ Added December 8, 2026, when more of the project's images were put in the README
 | `reports/conceptual-design-individual.pdf` | The letterhead footer line (a university street address and switchboard number) was removed from each page. Document metadata cleared. |
 | `slides/design-review-2.pdf` | Five hyperlinks to the team's working files were removed. The visible link text on the slides is unchanged. Document metadata cleared. |
 | `map/index.html` | Five range dashes in legend labels were rewritten as "to". Nothing else was changed. |
-| `media/map/map-the-grounds-3d.png` | Cropped on the right to remove an organization's logo at the edge. |
+| `media/map/map-the-grounds-3d.png` | Cropped on the right to remove an organization's logo at the edge. The place photo slot in The Grounds label (it showed a broken image) was painted over. |
 | `media/map/map-overview-3d.jpg` | Three small place photos inside map labels painted over (sources not recorded). |
 | `media/map/map-the-grounds-sumo-check.jpg`, `media/map/map-downtown-alternatives-panel.jpg` | Cropped to leave out a railroad logo and place photos. |
 | `media/figures/dr1-light-rail-vs-streetcar-table.png` | Cut to the table; the slide's outside photo is not included. |
-| `media/figures/five-way-recommendation.png` | The two AI concept renders on the right of the slide were blanked and the slide trimmed to the plan. |
+| `media/figures/five-way-recommendation.png` | The two AI concept renders on the right of the slide were blanked and the slide trimmed to the plan. The footer was cut to its Bing Maps credit, since its note about the AI renders no longer applies. |
 | Other PDFs in `reports/` and `slides/` | Document metadata cleared, pages unchanged. `slides/design-review-1.pdf` is byte for byte the exported file. |

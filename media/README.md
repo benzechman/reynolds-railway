@@ -31,7 +31,7 @@ Cut from the documents in `reports/` and `slides/` so the README can show them. 
 | `tc3-downtown-why-4th-street.png` | Technical Check-In 3 slides, slide 2 | Corridor map view (see map/ below) |
 | `five-way-existing-problems.png` | Indiana Ave Five-Way slides, slide 2 | Bing Maps aerial, credited on the slide |
 | `five-way-screening-matrix.png` | Indiana Ave Five-Way slides, slide 4 | None |
-| `five-way-recommendation.png` | Indiana Ave Five-Way slides, slide 5, without its two AI concept renders (they show people) | Bing Maps aerial, noted on the slide |
+| `five-way-recommendation.png` | Indiana Ave Five-Way slides, slide 5, without its two AI concept renders (they show people); footer cut to the Bing Maps credit | Bing Maps aerial, noted on the slide |
 | `five-way-title-corridor-b.png` | Indiana Ave Five-Way slides, slide 1 | Esri World Imagery and a Google Earth view from the corridor map's ride, both credited on the slide |
 | `five-way-alternatives-considered.png` | Indiana Ave Five-Way slides, slide 3 | The same Bing Maps aerial as slide 2, with design overlays |
 | `tc3-questions-for-the-panel.png` | Technical Check-In 3 slides, slide 3 | None |
@@ -54,7 +54,7 @@ Screenshots of the [Reynolds Railway Corridor Explorer](https://claude.ai/artifa
 | File | What it shows |
 |---|---|
 | `map-reynolda-campus-station.png` | 3D view near the Wake Forest Reynolda Campus station, the start of Corridor A |
-| `map-the-grounds-3d.png` | 3D view of University Pkwy at The Grounds with level of service markers (cropped on the right) |
+| `map-the-grounds-3d.png` | 3D view of University Pkwy at The Grounds with level of service markers (cropped on the right; the empty place photo slot in The Grounds label painted over) |
 | `map-delay-beam-university-pkwy.png` | Close view of one delay marker |
 | `map-downtown-candidate-streets-3d.jpg` | Downtown candidate streets, chosen route in blue |
 | `map-ride-view-phone.png` | Ride view along Corridor A on a phone |
