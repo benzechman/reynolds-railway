@@ -262,6 +262,7 @@ In this repository that is the three documents in [`reports/`](reports/), the tw
 | November 2026 | Reynolds Railway Corridor Explorer | Interactive map | Mine | [live page](https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G), [map/](map/) |
 | November 2026 | Corridor A and Corridor B route geometry | KML, GPX, GeoJSON | Mine | [geo/](geo/) |
 | November 20, 2026 | Downtown route solver | Python script | Mine | [analysis/route-solver/](analysis/route-solver/) |
+| December 9, 2026 | Design Report 2, Appendix B: ArcGIS notebook code and reference map package | Python scripts, ArcGIS Pro map package | Team of four | [appendix-b/](appendix-b/) |
 
 Not here yet:
 
@@ -283,6 +284,7 @@ The full list of what was held back, and why, is in [LEFT_OUT.md](LEFT_OUT.md).
 | [`media/`](media/) | Team logo, route option maps, figures cut from the slides and reports, map screenshots, ride previews and stills, with credits |
 | [`geo/`](geo/) | Corridor A and B as KML, GPX and GeoJSON |
 | [`analysis/route-solver/`](analysis/route-solver/) | The downtown shortest-path solver |
+| [`appendix-b/`](appendix-b/) | Design Report 2, Appendix B: the ArcGIS Pro notebook scripts and the reference map package (`.mpkx`) |
 | [`assets/`](assets/), [`tools/`](tools/) | The animated header and section openers of this page, and the two scripts that draw them |
 
 ## Sources and credits
