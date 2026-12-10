@@ -2,21 +2,22 @@
 
 Appendix A of the Reynolds Railway Design Report 2 (EGR 314, Wake Forest University, December 9, 2026).
 
-In September 2026 the team met with four groups of stakeholders before settling the streetcar route: City of Winston-Salem engineering, City of Winston-Salem transportation planning, Winston-Salem State University, and Wake Forest University campus planning. These minutes record who attended each meeting, what was discussed, and the next steps the team took away. The constraints, data sources and contacts raised here shaped the corridor screening, traffic analysis and station choices in the report.
+In September 2026 the team met with four groups of stakeholders before settling the streetcar route. These minutes record who attended each meeting, what was discussed, and the next steps the team took away. The constraints, data sources and contacts raised here shaped the corridor screening, traffic analysis and station choices in the report.
 
-| Date | Stakeholder |
+| # | Date | Stakeholder | Attendees |
+|:-:|---|---|---|
+| 1 | September 16, 2026 | [City of Winston-Salem: Civil Engineering Design](#1-city-of-winston-salem-civil-engineering-design) | Chris Smitherman<br>Craig Nursey |
+| 2 | September 21, 2026 | [City of Winston-Salem: Transportation Planning](#2-city-of-winston-salem-transportation-planning) | John Hanes |
+| 3 | September 22, 2026 | [Winston-Salem State University: Geography](#3-winston-salem-state-university-geography) | Dr. Russell M. Smith |
+| 4 | September 28, 2026 | [Wake Forest University: Campus Planning and Real Estate](#4-wake-forest-university-campus-planning-and-real-estate) | Anna Hawryluk<br>Karen Hart Huey |
+
+## 1. City of Winston-Salem: Civil Engineering Design
+
+| Meeting | |
 |---|---|
-| [September 16, 2026](#wednesday-sept-16--from-1115-am---1215-pm) | City of Winston-Salem, Civil Engineering Design |
-| [September 21, 2026](#monday-sept-21--from-400-pm---430-pm) | City of Winston-Salem, Transportation Planning |
-| [September 22, 2026](#tues-sep-22-from-1000---1100-am) | Winston-Salem State University, Geography |
-| [September 28, 2026](#monday-928-from-4-5pm) | Wake Forest University, Campus Planning and Real Estate |
-
-## Wednesday Sept. 16  from 11:15 AM - 12:15 PM
-
-**Attendees**
-
-- Chris Smitherman, P.E., Civil Engineering Design Coordinator, City of Winston-Salem
-- Craig Nursey, P.E., Civil Engineering Design Coordinator, City of Winston-Salem
+| **Date** | Wednesday, September 16, 2026 |
+| **Time** | 11:15 AM - 12:15 PM |
+| **Attendees** | Chris Smitherman, P.E., Civil Engineering Design Coordinator, City of Winston-Salem<br>Craig Nursey, P.E., Civil Engineering Design Coordinator, City of Winston-Salem |
 
 ### 1. Scope & Strategy
 
@@ -42,11 +43,17 @@ In September 2026 the team met with four groups of stakeholders before settling 
 - **Data Collection:** Extract GIS layers (NCDOT GOINC / Forsyth GeoData) and peak traffic metrics.
 - **Stakeholder Outreach:** Schedule meetings with Hunter Staszak (Planning), Liam Bowman (Winston-Salem DOT), and Union Station transit contacts.
 
-## Monday Sept. 21  from 4:00 PM - 4:30 PM
+<sub>[Back to the meeting list](#appendix-a-meeting-minutes)</sub>
 
-**Attendees**
+---
 
-- John Hanes, AICP, Transportation Principal Planner, City of Winston-Salem
+## 2. City of Winston-Salem: Transportation Planning
+
+| Meeting | |
+|---|---|
+| **Date** | Monday, September 21, 2026 |
+| **Time** | 4:00 PM - 4:30 PM |
+| **Attendees** | John Hanes, AICP, Transportation Principal Planner, City of Winston-Salem |
 
 ### 1. Transit Systems, Alignment & Right-of-Way (ROW)
 
@@ -69,11 +76,17 @@ In September 2026 the team met with four groups of stakeholders before settling 
   - **Utilities:** Reach out to Duke Energy directly to evaluate electrical grid demand capacity and power distribution feasibility along the proposed corridor.
   - **City Engineering & Planning:** Consult municipal engineering and city planning documents (e.g., Winston-Salem Comprehensive Plan) for ROW boundaries.
 
-## Tues Sep. 22 from 10:00 - 11:00 AM
+<sub>[Back to the meeting list](#appendix-a-meeting-minutes)</sub>
 
-**Attendees**
+---
 
-- Dr. Russell M. Smith, Professor of Geography, Winston-Salem State University
+## 3. Winston-Salem State University: Geography
+
+| Meeting | |
+|---|---|
+| **Date** | Tuesday, September 22, 2026 |
+| **Time** | 10:00 AM - 11:00 AM |
+| **Attendees** | Dr. Russell M. Smith, Professor of Geography, Winston-Salem State University |
 
 ### 1. WSSU Alignment & Campus Context
 
@@ -105,12 +118,17 @@ In September 2026 the team met with four groups of stakeholders before settling 
 - **Affordability Analysis:** Compile AAA vehicle cost data vs. local median income.
 - **Design Review:** Add Russell to the upcoming design review schedule.
 
-## Monday 9/28 from 4-5pm
+<sub>[Back to the meeting list](#appendix-a-meeting-minutes)</sub>
 
-**Attendees**
+---
 
-- Anna Hawryluk, AICP, CZO, Director of Campus Planning, Wake Forest University
-- Karen Hart Huey, Associate VP, Planning, Real Estate & Space Strategies, Wake Forest University
+## 4. Wake Forest University: Campus Planning and Real Estate
+
+| Meeting | |
+|---|---|
+| **Date** | Monday, September 28, 2026 |
+| **Time** | 4:00 PM - 5:00 PM |
+| **Attendees** | Anna Hawryluk, AICP, CZO, Director of Campus Planning, Wake Forest University<br>Karen Hart Huey, Associate VP, Planning, Real Estate & Space Strategies, Wake Forest University |
 
 ### Project Overview & Pivots
 
@@ -148,3 +166,5 @@ In September 2026 the team met with four groups of stakeholders before settling 
 - Email follow-ups for developer and facilities introductions (including WSSU contacts).
 - Review public feedback and surveys for Long Branch Trail Phase 3 alignments.
 - Schedule next design review while respecting faculty standing commitments (avoiding Monday 8 AM–12 PM and Tuesday 3 PM).
+
+<sub>[Back to the meeting list](#appendix-a-meeting-minutes)</sub>
