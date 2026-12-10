@@ -263,7 +263,7 @@ In this repository that is the three documents in [`reports/`](reports/), the tw
 | November 2026 | Reynolds Railway Corridor Explorer | Interactive map | Mine | [live page](https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G), [map/](map/) |
 | November 2026 | Corridor A and Corridor B route geometry | KML, GPX, GeoJSON | Mine | [geo/](geo/) |
 | November 20, 2026 | Downtown route solver | Python script | Mine | [analysis/route-solver/](analysis/route-solver/) |
-| December 9, 2026 | December 9, 2026 | Appendix A: Meeting Minutes (Design Report 2) | Stakeholder meeting minutes, September 2026 | Team of four | [Appendix-A-Meeting-Minutes/](Appendix-A-Meeting-Minutes/) |
+| December 9, 2026 | Appendix A: Meeting Minutes (Design Report 2) | Stakeholder meeting minutes, September 2026 | Team of four | [Appendix-A-Meeting-Minutes/](Appendix-A-Meeting-Minutes/) |
 | December 9, 2026 | Appendix B: ArcGIS Notebook Code and Reference File (Design Report 2) | Python scripts, ArcGIS Pro map package | Team of four | [Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/](Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/) |
 
 Not here yet:
