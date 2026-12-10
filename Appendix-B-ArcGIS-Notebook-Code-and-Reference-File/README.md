@@ -1,6 +1,8 @@
-# Design Report 2, Appendix B: ArcGIS Notebook Code and Reference File
+# Appendix B: ArcGIS Notebook Code and Reference File
 
-The team's ArcGIS Pro notebook code and the reference map package behind the corridor constraint analysis in Design Report 2 (Section 2.6).
+Appendix B of the Reynolds Railway Design Report 2 (EGR 314, Wake Forest University, December 9, 2026).
+
+The corridor screening scores every street and rail segment between the Reynolda Campus and downtown Winston-Salem against the project's constraints (Section 2.6 of the report). These three ArcGIS Pro notebook scripts write those constraint values onto the `network_lines` layer: whether a segment crosses a FEMA flood hazard line, whether it lies within 500 ft of a historic resource, and how transportation-disadvantaged the area around it is. The reference map package holds the network and layers the scripts run on, so anyone with ArcGIS Pro can rerun the analysis.
 
 | File | What it does |
 |---|---|

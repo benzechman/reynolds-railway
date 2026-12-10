@@ -12,7 +12,7 @@
   <a href="slides/">Slides</a> |
   <a href="geo/">Route geometry</a> |
   <a href="analysis/route-solver/">Route solver</a> |
-  <a href="appendix-b/">DR2 Appendix B code</a>
+  <a href="Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/">Appendix B: ArcGIS Notebook Code and Reference File</a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/s1_routes_dark.svg"><img alt="01 Routes. Four concepts, one carried forward. Each is built on a corridor that already exists. A, University Pkwy: 3.5 mi, reaches 3 of 3 required hubs, rank total 8, carried forward. B, Reynolds Blvd and the rail line: 4.3 mi, 2 of 3, out at step 1. C, the loop: 7.9 mi, 3 of 3, rank total 12. D, Reynolda Road: not measured, 2 of 3, out at step 1. Source: conceptual design document, Figures 1 and 2. Pixel art of the four route option maps." src="assets/s1_routes_light.svg" width="100%"></picture>
@@ -262,7 +262,7 @@ In this repository that is the three documents in [`reports/`](reports/), the tw
 | November 2026 | Reynolds Railway Corridor Explorer | Interactive map | Mine | [live page](https://claude.ai/artifact/L5r66M8fBkwAvu2PuxXq3G), [map/](map/) |
 | November 2026 | Corridor A and Corridor B route geometry | KML, GPX, GeoJSON | Mine | [geo/](geo/) |
 | November 20, 2026 | Downtown route solver | Python script | Mine | [analysis/route-solver/](analysis/route-solver/) |
-| December 9, 2026 | Design Report 2, Appendix B: ArcGIS notebook code and reference map package | Python scripts, ArcGIS Pro map package | Team of four | [appendix-b/](appendix-b/) |
+| December 9, 2026 | Appendix B: ArcGIS Notebook Code and Reference File (Design Report 2) | Python scripts, ArcGIS Pro map package | Team of four | [Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/](Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/) |
 
 Not here yet:
 
@@ -284,7 +284,7 @@ The full list of what was held back, and why, is in [LEFT_OUT.md](LEFT_OUT.md).
 | [`media/`](media/) | Team logo, route option maps, figures cut from the slides and reports, map screenshots, ride previews and stills, with credits |
 | [`geo/`](geo/) | Corridor A and B as KML, GPX and GeoJSON |
 | [`analysis/route-solver/`](analysis/route-solver/) | The downtown shortest-path solver |
-| [`appendix-b/`](appendix-b/) | Design Report 2, Appendix B: the ArcGIS Pro notebook scripts and the reference map package (`.mpkx`) |
+| [`Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/`](Appendix-B-ArcGIS-Notebook-Code-and-Reference-File/) | Appendix B of Design Report 2: the three ArcGIS Pro notebook scripts (flood intersection, historic proximity, TDI scaling) and the reference map package (`.mpkx`) they run on |
 | [`assets/`](assets/), [`tools/`](tools/) | The animated header and section openers of this page, and the two scripts that draw them |
 
 ## Sources and credits
