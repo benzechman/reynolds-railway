@@ -18,7 +18,7 @@ Assembled on December 7, 2026. Everything below exists, was looked at, and was h
 | Design review handouts | They list city staff, faculty and students with email addresses, and carry the City seal and the University seal. |
 | Team check-in documents (Technical Check-In 1, 2 and 3, team versions) | Each teammate's section is written under that teammate's name. Only my own check-in submissions are here. |
 | Technical Check-In 4 team deck | A working deck with unfinished slides, a teammate's note and a link to a working file. |
-| Team master document, team contract, peer and team evaluations, meeting notes and recordings | Contact lists, phone numbers, signatures, evaluations of teammates, and other people's words. |
+| Team master document, team contract, peer and team evaluations, internal meeting notes and recordings (the September 2026 stakeholder meeting minutes are published as Appendix A) | Contact lists, phone numbers, signatures, evaluations of teammates, and other people's words. |
 | A teammate's planning cost estimate sheet | Another student's analysis. |
 
 ## Held back for third-party rights
