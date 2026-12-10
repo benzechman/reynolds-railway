@@ -11,7 +11,8 @@
   <a href="reports/">Reports</a> |
   <a href="slides/">Slides</a> |
   <a href="geo/">Route geometry</a> |
-  <a href="analysis/route-solver/">Route solver</a>
+  <a href="analysis/route-solver/">Route solver</a> |
+  <a href="appendix-b/">DR2 Appendix B code</a>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/s1_routes_dark.svg"><img alt="01 Routes. Four concepts, one carried forward. Each is built on a corridor that already exists. A, University Pkwy: 3.5 mi, reaches 3 of 3 required hubs, rank total 8, carried forward. B, Reynolds Blvd and the rail line: 4.3 mi, 2 of 3, out at step 1. C, the loop: 7.9 mi, 3 of 3, rank total 12. D, Reynolda Road: not measured, 2 of 3, out at step 1. Source: conceptual design document, Figures 1 and 2. Pixel art of the four route option maps." src="assets/s1_routes_light.svg" width="100%"></picture>
